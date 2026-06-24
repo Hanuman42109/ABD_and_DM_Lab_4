@@ -19,9 +19,9 @@ Models are evaluated with **MAE, MSE, RMSE, and R²**.
 
 ## Key Insights
 1. **Multiple Regression** outperforms Simple Linear Regression significantly (R² ~0.53 vs ~0.33) because disease progression is inherently multivariate.
-2. **Polynomial Regression** shows clear overfitting at degree 8 — training R² keeps rising while test R² drops below degree 2.
+2. **Polynomial Regression** shows clear overfitting at degree 8 - training R² keeps rising while test R² drops below degree 2.
 3. **Ridge and Lasso** both match Multiple Regression performance; on this dataset regularization provides stability rather than a dramatic accuracy boost.
-4. **Lasso** performs automatic feature selection — at alpha=10 it zeros out several features entirely.
+4. **Lasso** performs automatic feature selection - at alpha=10 it zeros out several features entirely.
 5. **Alpha tuning** is critical: very small alpha ≈ no regularization; very large alpha ≈ underfitting.
 
 ## Challenges & Decisions
